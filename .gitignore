@@ -5,3 +5,4 @@ __pycache__/
 data/*.csv
 data/yf-cache/
 results/*.csv
+results_sim/

@@ -1,5 +1,7 @@
 # vol-to-weights
 
+[![tests](https://github.com/paul-elie-cros/vol-to-weights/actions/workflows/tests.yml/badge.svg)](https://github.com/paul-elie-cros/vol-to-weights/actions/workflows/tests.yml)
+
 Does a better volatility forecast give you a better portfolio, or do the constraints decide most of it?
 
 I started this project at the end of my first semester of the Master's in Economics of Global Risks at TSE. Several courses were asking the same questions from different sides, and I wanted to put them in one piece of code:
@@ -57,7 +59,7 @@ pip install chronos-forecasting
 python run.py
 ```
 
-`python run.py --simulate --no-chronos` runs everything on a fake market where every asset follows a known GARCH(1,1). It needs no internet and finishes in a few seconds. It is a useful sanity check: on that market GARCH should beat EWMA, and it does.
+`python run.py --simulate --no-chronos --out results_sim` runs everything on a fake market where every asset follows a known GARCH(1,1). It needs no internet, finishes in a few seconds and writes to `results_sim/`, so the real-data results stay untouched. It is a useful sanity check: on that market GARCH should beat EWMA, and it does.
 
 Prices are downloaded once from Yahoo Finance with `yfinance` and cached in `data/prices.csv`.
 
